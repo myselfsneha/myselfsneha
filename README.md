@@ -1,80 +1,88 @@
+ <!-- GitHub Profile README: README.md -->
 
 <!--
   SNEHA SINGH | GitHub Profile README
-  Theme: Cyber Terminal • Neon Green + Purple + Blue
+  Identity: Cyber Terminal • Neon Green × Purple × Electric Blue
 -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:00FF9C,50:8B5CF6,100:38BDF8&text=Sneha%20Singh&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=building%20things%20that%20actually%20work%20%F0%9F%92%BB&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Sneha Singh"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=230&color=0:00FF9C,50:8B5CF6,100:38BDF8&text=Sneha%20Singh&fontColor=FFFFFF&fontSize=60&fontAlignY=40&desc=code.%20create.%20debug.%20repeat.%20%F0%9F%92%BB&descAlignY=62&descSize=17&animation=fadeIn" width="100%" alt="Sneha Singh - Developer"/>
 
 <a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=00FF9C&center=true&vCenter=true&width=650&height=50&lines=M.Sc.+Computer+Science+%40+DAVV;Full-Stack+Developer;Software+Development+%7C+AI%2FML;building%2C+breaking%2C+learning%2C+repeating;turning+ideas+into+working+projects" alt="Typing introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=850&color=00FF9C&center=true&vCenter=true&width=750&height=55&lines=M.Sc.+Computer+Science+%40+DAVV;Full-Stack+Developer;Software+Development+%7C+AI%2FML;building+ideas+into+working+software;debugging+is+part+of+the+character+development" alt="Developer introduction"/>
 </a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=myselfsneha&style=for-the-badge&color=8B5CF6&label=PROFILE+VISITORS" alt="Profile visitors"/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://myselfsneha.github.io/sneha-portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/singh--sneha)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myselfsneha)
+<br/><br/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://myselfsneha.github.io/sneha-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/singh--sneha)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myselfsneha)
 
 </div>
 
 ---
 
-## `whoami` 👾
+## `01 // whoami` 👾
 
 ```bash
-$ whoami
+┌──(sneha㉿github)-[~]
+└─$ whoami
+
 Sneha Singh
 
-$ education
-M.Sc. Computer Science @ DAVV, Indore
+└─$ cat developer.profile
 
-$ focus
-Full-Stack Development | Software Engineering
-
-$ exploring
-AI/ML | Data Science | Emerging Technologies
-
-$ current_mission
-Turning curious ideas into functional software.
+EDUCATION   : M.Sc. Computer Science @ DAVV, Indore
+DOMAIN      : Software Development & Engineering
+INTERESTS   : Full-Stack | Backend | AI/ML
+APPROACH    : Learn → Build → Break → Debug → Improve
+OBJECTIVE   : Create software that solves actual problems.
 ```
 
-I'm a Computer Science postgraduate interested in building software, understanding systems, and exploring how technology can solve real-world problems.
+Hey! I'm Sneha, a Computer Science postgraduate who enjoys turning ideas into functional software.
 
-I enjoy taking an idea from *"wait, can we actually build this?"* to something functional — figuring things out, connecting different components, debugging questionable decisions, and learning along the way.
+I'm interested in understanding how things work behind the interface — the APIs, databases, integrations, architecture, and all the little details that make an application actually work.
+
+I enjoy the entire development process: experimenting with ideas, building interfaces, connecting systems, debugging unexpected behaviour, and making things better with every iteration.
 
 - 🎓 Pursuing **M.Sc. Computer Science at DAVV, Indore**
-- 💻 Building full-stack applications and exploring software engineering
-- ⚙️ Interested in backend development, APIs, databases, and system design
+- 💻 Building full-stack applications and practical software projects
+- ⚙️ Interested in backend engineering, APIs, databases, and system design
 - 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🌱 Learning something new, experimenting, and building one project at a time
+- 🧩 Enjoy solving integration problems and bringing disconnected modules together
+- 🌱 Constantly learning, experimenting, and improving through hands-on development
 
 ```text
-STATUS      : building ███████░░░ always in progress
-DEBUGGING   : character development
-BUGS        : probably yes
-CURIOSITY   : unlimited
-NEXT GOAL   : build something worth remembering
+┌──────────────────────────────────────────────┐
+│              CURRENT SYSTEM STATUS            │
+├──────────────────────────────────────────────┤
+│  BUILDING       ████████░░   IN PROGRESS      │
+│  DEBUGGING      ██████████   ALWAYS           │
+│  CURIOSITY      ∞            UNLIMITED        │
+│  BUGS           ?            CLASSIFIED       │
+│  MOTIVATION     ACTIVE       NO OFF SWITCH    │
+└──────────────────────────────────────────────┘
 ```
 
-## `tech --stack` 🧰
+## `02 // tech --stack` 🧰
 
-*Technologies I've worked with, explored, and continue to develop my skills in.*
+*My development toolkit — technologies I've worked with, explored, and continue to strengthen.*
 
 <div align="center">
 
-**PROGRAMMING LANGUAGES**
+### `LANGUAGES`
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 
-**FRONTEND & BACKEND DEVELOPMENT**
+### `FRONTEND & BACKEND`
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -83,13 +91,13 @@ NEXT GOAL   : build something worth remembering
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-**DATABASES & CLOUD**
+### `DATABASES & CLOUD`
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-**DATA SCIENCE & AI/ML**
+### `DATA SCIENCE & AI`
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
@@ -97,7 +105,7 @@ NEXT GOAL   : build something worth remembering
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-8B5CF6?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-**TOOLS & WORKFLOW**
+### `DEVELOPER TOOLS`
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -109,17 +117,40 @@ NEXT GOAL   : build something worth remembering
 
 </div>
 
-## `ls ./projects` 🚀
+## `03 // ls ./projects` 🚀
 
-*A collection of things I've built, contributed to, and learned from.*
+*Not just repositories. Each project represents a problem explored, a system built, or something new learned.*
 
-### 01. Diamond Square — Society Management System
+### `01` — EduNexus | Campus Impact Engine
 
-A full-stack application designed to bring residential community management workflows into one platform.
+<sub>ACADEMIC PROJECT · FULL-STACK DEVELOPMENT · TEAM: CODE AND CONQUER</sub>
+
+An academic coordination platform evolving beyond conventional student management into a **Campus Impact Engine** — connecting institutional workflows with meaningful campus participation and coordination.
+
+- 🏫 Integrated academic and administrative workflows
+- ⚡ Campus Impact Engine for campus-level initiatives and coordination
+- 🔐 JWT authentication and role-based access control
+- 📊 Interactive interfaces for institutional operations
+- 🔗 Frontend/backend integration and API workflows
+- 🗄️ Database migration and backend integration improvements
+- 🚀 Deployed frontend and backend infrastructure
+
+**Tech stack:** React · Vite · JavaScript · Node.js · Express · Supabase PostgreSQL · JWT · Recharts
+
+[![Repository](https://img.shields.io/badge/EXPLORE_REPOSITORY-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myselfsneha/EduNexus)
+[![Live Demo](https://img.shields.io/badge/OPEN_LIVE_PLATFORM-00FF9C?style=for-the-badge&logo=vercel&logoColor=black)](https://edu-nexus-lilac.vercel.app/)
+
+---
+
+### `02` — Diamond Square | Society Management System
+
+<sub>FULL-STACK WEB APPLICATION</sub>
+
+A residential society management platform designed to bring essential community operations into one connected application.
 
 - 🏢 Resident management and authentication
-- 📝 Complaint management and tracking
-- 🚪 Visitor records and tracking
+- 📝 Complaint registration and tracking
+- 🚪 Visitor records and monitoring
 - 📢 Notices and maintenance-related workflows
 - 🔗 REST API integration and relational database management
 
@@ -129,68 +160,75 @@ A full-stack application designed to bring residential community management work
 
 ---
 
-### 02. EduNexus — Student Management Platform
+### `03` — M9Vends | Food Processing & Industry Solutions
 
-A collaborative academic project developed as part of my M.Sc. Computer Science coursework.
+<sub>SOFTWARE DEVELOPMENT · INDUSTRY-FOCUSED WEB EXPERIENCE</sub>
 
-- 🖥️ React and Vite frontend development
-- ⚙️ Backend integration using Node.js and Express
-- 🗄️ MySQL database operations
-- 🔐 JWT-based authentication
-- 📚 Faculty management and timetable functionality
+A web development project focused on presenting food-processing industry solutions through a structured, modern digital experience.
 
-**Tech stack:** React · Vite · JavaScript · Node.js · Express · MySQL
+- 🏭 Industry-specific content across 16 industries
+- 🎨 Industry-aligned visual presentation
+- 🧭 Improved navigation and content discovery
+- ⚙️ Frontend development and production build validation
 
-[![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myselfsneha/EduNexus)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-00FF9C?style=for-the-badge&logo=vercel&logoColor=black)](https://edu-nexus-lilac.vercel.app/)
+**Tech stack:** React · Vite · Tailwind CSS · JavaScript
+
+[![Website](https://img.shields.io/badge/VISIT_M9VENDS-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://m9vends.com/)
+[![GitHub](https://img.shields.io/badge/PROJECT_REPOSITORY-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myselfsneha/M9Vends-Food-Processing)
 
 ---
 
-### 03. Rohan Portfolio — Musician Portfolio Website
+### `04` — Rohan Portfolio | Musician Portfolio Website
 
-A collaborative portfolio website for musician Rohan Pande, combining visual storytelling with music-focused web experiences.
+<sub>COLLABORATIVE WEB DEVELOPMENT</sub>
+
+A musician-focused portfolio experience combining visual storytelling, music integrations, and responsive web design.
 
 - 🎸 Musician-focused portfolio presentation
 - 🎵 Spotify and YouTube integrations
-- 🎨 Visual storytelling and responsive design
+- 🎨 Responsive layouts and visual storytelling
 - 💻 Collaborative website redesign
 
-**Tech stack:** JavaScript · Web Development
+**Tech stack:** JavaScript · HTML · CSS · Web Integrations
 
 [![Repository](https://img.shields.io/badge/VIEW_REPOSITORY-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myselfsneha/rohan-portfolio)
 
 ---
 
-### 04. Sneha Portfolio — Personal Developer Website
+### `05` — Sneha Portfolio | Personal Developer Website
 
-My own corner of the internet, built to showcase my work, skills, projects, and professional journey.
+<sub>PERSONAL PROJECT · DEVELOPER BRANDING</sub>
+
+My own corner of the internet — a portfolio showcasing my projects, skills, and journey in software development.
 
 - 🌐 Personal developer portfolio
 - 💻 Responsive web design
-- 🔗 Project and professional profile links
+- 🔗 Project showcase and professional links
 
 **Tech stack:** HTML · CSS · JavaScript
 
-[![Live Portfolio](https://img.shields.io/badge/VISIT_PORTFOLIO-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://myselfsneha.github.io/sneha-portfolio/)
+[![LIVE PORTFOLIO](https://img.shields.io/badge/EXPLORE_PORTFOLIO-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://myselfsneha.github.io/sneha-portfolio/)
 
 ---
 
-### 05. Wedding Crunchers — Data Analysis
+### `06` — Wedding Crunchers | Exploratory Data Analysis
 
-A Python-based data analysis project exploring a wedding-related dataset.
+<sub>PYTHON · DATA ANALYSIS</sub>
+
+A data exploration project focused on extracting patterns and insights from a wedding-related dataset.
 
 - 🧹 Data cleaning and preprocessing
-- 🔍 Exploratory Data Analysis (EDA)
-- 📊 Data analysis and visualization
-- 📈 Identifying patterns and trends in structured data
+- 🔍 Exploratory Data Analysis
+- 📊 Statistical exploration and visualization
+- 📈 Pattern identification and interpretation
 
 **Tech stack:** Python · Pandas · NumPy · Matplotlib
 
 ---
 
-## `git stats` 📈
+## `04 // git stats` 📈
 
-*The contribution graph doesn't lie. Well, unless the widget breaks.*
+*Activity logs from the coding terminal. Consistency over perfection.*
 
 <div align="center">
 
@@ -198,31 +236,38 @@ A Python-based data analysis project exploring a wedding-related dataset.
 
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=myselfsneha&theme=transparent&hide_border=true&background=0D1117&ring=00FF9C&fire=8B5CF6&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myselfsneha&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&langs_count=8" alt="Most-used programming languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myselfsneha&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF9C&text_color=C9D1D9&langs_count=8" alt="Most used languages"/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=myselfsneha&bg_color=0D1117&color=C9D1D9&line=00FF9C&point=8B5CF6&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=myselfsneha&bg_color=0D1117&color=C9D1D9&line=00FF9C&point=8B5CF6&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub contribution graph"/>
 
 </div>
 
-> GitHub statistics are generated dynamically by third-party services. Displayed data and availability may vary.
+> Stats are generated dynamically by third-party services. Availability and displayed data may vary.
 
-## `./currently-learning` 🌱
+## `05 // currently-learning` 🌱
 
-```text
-[01] Artificial Intelligence & Machine Learning
-[02] Java + Data Structures & Algorithms
-[03] Advanced Full-Stack Development
-[04] Database Management & System Design
-[05] Computer Networks & Core CS Concepts
+```yaml
+current_focus:
+  - Artificial Intelligence & Machine Learning
+  - Java and Data Structures & Algorithms
+  - Advanced Full-Stack Development
+  - Database Management & System Design
+  - Computer Networks & Core CS Concepts
+
+development_philosophy:
+  - Build before overthinking.
+  - Understand before copying.
+  - Debug before giving up.
+  - Improve before calling it done.
 ```
 
-Not trying to learn everything overnight. Just building a stronger foundation, one concept and one project at a time.
+I don't believe in learning everything overnight. I'd rather understand a concept properly, apply it in a project, encounter a few unexpected bugs, and come out knowing more than I did yesterday.
 
-## `connect --with-sneha` 💌
+## `06 // connect --with-sneha` 💌
 
-Have an interesting project, collaboration idea, opportunity, or just want to talk tech?
+Have an interesting project, collaboration idea, opportunity, or just want to talk about technology?
 
-My inbox is open!
+Let's connect.
 
 <div align="center">
 
@@ -233,15 +278,21 @@ My inbox is open!
 <br/>
 
 ```bash
-$ echo "Thanks for stopping by!"
-Thanks for stopping by!
+┌──(sneha㉿github)-[~]
+└─$ echo "Thanks for visiting my profile!"
 
-$ git status
-Learning. Building. Improving.
+Thanks for visiting my profile!
+
+└─$ git status
+
+On branch: continuous-improvement
+Working tree: always evolving
+
+└─$ _
 ```
 
-**Building things, learning continuously, and growing one commit at a time.** 💚
+**Building things. Breaking things. Learning things. Making things better.** 💚
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:8B5CF6,100:38BDF8&height=100&section=footer" width="100%" alt="Cyber gradient footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:8B5CF6,100:38BDF8&height=110&section=footer" width="100%" alt="Neon gradient footer"/>
 
 </div>
