@@ -165,38 +165,25 @@ A residential society management platform designed to bring essential community 
 
 ## `04 // git stats` 📈
 
-*Less dashboard. More development history.*
+*The numbers behind the commits. Automatically generated and refreshed through GitHub Actions.*
 
 <div align="center">
 
-```text
-┌──────────────────────────────────────────────────────┐
-│              GITHUB // ACTIVITY CONSOLE              │
-├──────────────────────────────────────────────────────┤
-│                                                      │
-│  [01] CONTRIBUTIONS                                  │
-│      Commits · Pull Requests · Activity              │
-│      → github.com/myselfsneha?tab=overview            │
-│                                                      │
-│  [02] REPOSITORIES                                   │
-│      Projects · Experiments · Open Source            │
-│      → github.com/myselfsneha?tab=repositories        │
-│                                                      │
-│  [03] CODE & LANGUAGES                               │
-│      Explore the code behind the projects             │
-│      → github.com/myselfsneha                         │
-│                                                      │
-│  [04] STARRED PROJECTS                               │
-│      Tools · Ideas · Interesting builds               │
-│      → github.com/myselfsneha?tab=stars               │
-│                                                      │
-└──────────────────────────────────────────────────────┘
-```
+### `01 // GITHUB OVERVIEW`
 
-[![Contributions](https://img.shields.io/badge/01-CONTRIBUTIONS-00FF9C?style=for-the-badge&logo=github&logoColor=black)](https://github.com/myselfsneha?tab=overview)
-[![Repositories](https://img.shields.io/badge/02-REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myselfsneha?tab=repositories)
-[![Code](https://img.shields.io/badge/03-EXPLORE_CODE-38BDF8?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/myselfsneha)
-[![Stars](https://img.shields.io/badge/04-STARRED_PROJECTS-F7DF1E?style=for-the-badge&logo=github&logoColor=black)](https://github.com/myselfsneha?tab=stars)
+<img src="./profile/stats.svg" width="100%" alt="GitHub statistics — stars, commits, pull requests and issues"/>
+
+<br/>
+
+### `02 // MOST USED LANGUAGES`
+
+<img src="./profile/top-languages.svg" width="65%" alt="Most used programming languages"/>
+
+<br/>
+
+### `03 // CONTRIBUTION STREAK`
+
+<img src="./profile/streak.svg" width="100%" alt="GitHub contribution streak — current streak, longest streak and active days"/>
 
 </div>
 
@@ -213,7 +200,7 @@ Consistency > Perfect streaks
 
 **The contribution graph tells one story. The repositories tell the rest.**
 
-<sub>⚙️ Source: GitHub · Explore the profile for live activity and repository details.</sub>
+<sub>⚙️ Source: GitHub API · Stats generated automatically and stored in this repository.</sub>
 
 ## `05 // currently-learning` 🌱
 
