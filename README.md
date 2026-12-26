@@ -1,4 +1,4 @@
- <!-- GitHub Profile README: README.md -->
+<!-- GitHub Profile README: README.md -->
 
 <!-- SNEHA SINGH | Cyber Terminal • Neon Green × Purple × Electric Blue -->
 
@@ -165,21 +165,24 @@ A residential society management platform designed to bring essential community 
 
 ## `04 // git stats` 📈
 
-*The numbers behind the commits. Automatically generated, locally stored, and updated daily.*
+*The numbers behind the commits. Live snapshots of GitHub activity.*
 
 <div align="center">
 
-<img width="49%" src="./profile/stats.svg" alt="GitHub statistics"/>
-
-<img width="49%" src="./profile/top-langs.svg" alt="Most used programming languages"/>
+<a href="https://github.com/myselfsneha">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=myselfsneha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+</a>
+<a href="https://github.com/myselfsneha">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myselfsneha&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+</a>
 
 <br/>
 
-<img width="85%" src="./profile/streak.svg" alt="GitHub contribution streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=myselfsneha&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 
 </div>
 
-<sub>⚙️ GitHub Actions · Daily updates · Asia/Kolkata timezone</sub>
+<sub>⚙️ Live stats · GitHub-powered · Automatically refreshed</sub>
 
 > Contribution history is also available directly through GitHub's native contribution graph.
 
