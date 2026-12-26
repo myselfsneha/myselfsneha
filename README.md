@@ -165,26 +165,55 @@ A residential society management platform designed to bring essential community 
 
 ## `04 // git stats` 📈
 
-*The numbers behind the commits. Live snapshots of GitHub activity.*
+*Less dashboard. More development history.*
 
 <div align="center">
 
-<a href="https://github.com/myselfsneha">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=myselfsneha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-</a>
-<a href="https://github.com/myselfsneha">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=myselfsneha&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
-</a>
+```text
+┌──────────────────────────────────────────────────────┐
+│              GITHUB // ACTIVITY CONSOLE              │
+├──────────────────────────────────────────────────────┤
+│                                                      │
+│  [01] CONTRIBUTIONS                                  │
+│      Commits · Pull Requests · Activity              │
+│      → github.com/myselfsneha?tab=overview            │
+│                                                      │
+│  [02] REPOSITORIES                                   │
+│      Projects · Experiments · Open Source            │
+│      → github.com/myselfsneha?tab=repositories        │
+│                                                      │
+│  [03] CODE & LANGUAGES                               │
+│      Explore the code behind the projects             │
+│      → github.com/myselfsneha                         │
+│                                                      │
+│  [04] STARRED PROJECTS                               │
+│      Tools · Ideas · Interesting builds               │
+│      → github.com/myselfsneha?tab=stars               │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+```
 
-<br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=myselfsneha&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+[![Contributions](https://img.shields.io/badge/01-CONTRIBUTIONS-00FF9C?style=for-the-badge&logo=github&logoColor=black)](https://github.com/myselfsneha?tab=overview)
+[![Repositories](https://img.shields.io/badge/02-REPOSITORIES-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/myselfsneha?tab=repositories)
+[![Code](https://img.shields.io/badge/03-EXPLORE_CODE-38BDF8?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/myselfsneha)
+[![Stars](https://img.shields.io/badge/04-STARRED_PROJECTS-F7DF1E?style=for-the-badge&logo=github&logoColor=black)](https://github.com/myselfsneha?tab=stars)
 
 </div>
 
-<sub>⚙️ Live stats · GitHub-powered · Automatically refreshed</sub>
+```bash
+┌──(sneha㉿github)-[~/activity]
+└─$ git log --oneline
 
-> Contribution history is also available directly through GitHub's native contribution graph.
+Building > Bragging
+Learning > Counting
+Consistency > Perfect streaks
+
+└─$ _
+```
+
+**The contribution graph tells one story. The repositories tell the rest.**
+
+<sub>⚙️ Source: GitHub · Explore the profile for live activity and repository details.</sub>
 
 ## `05 // currently-learning` 🌱
 
