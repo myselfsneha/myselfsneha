@@ -25,7 +25,7 @@ jobs:
 
       - name: Generate SVG cards
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_stats.py
 
       - name: Commit updated cards
